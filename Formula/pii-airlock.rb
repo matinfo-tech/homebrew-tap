@@ -3,8 +3,8 @@ class PiiAirlock < Formula
 
   desc "Local privacy gateway that keeps PII out of LLM traffic"
   homepage "https://pii-airlock.matinfo.tech/"
-  url "https://files.pythonhosted.org/packages/99/c2/8aee943efac9c08154fd62d912c8a136e11d41aa71e33afb7a0170e06380/pii_airlock-0.10.0.tar.gz"
-  sha256 "cf03899028c8df86853cca52c937c36755bcaeed0e580a335af0de97f3012103"
+  url "https://files.pythonhosted.org/packages/59/5d/06cc06c4454f90cf5b11cf0d0638a9f38bfcde49971c605d45f228f581eb/pii_airlock-1.0.0.tar.gz"
+  sha256 "240de23d9f43f33723dabe3a1862ef2e8eee7c232067754ed8d2317cb5947b04"
   license "MIT"
 
   depends_on "python@3.14"
